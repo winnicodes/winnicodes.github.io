@@ -1,32 +1,129 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="UTF-8">
-    <title> winni.codes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>winnicodes</title>
+    <meta name="description" content="winnicodes — small, self-hosted, no-nonsense tools. Timetracking, a Paperless-NGX dashboard and a Windows PDF preview repair utility.">
+    <meta name="theme-color" content="#24333d">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="winnicodes">
+    <meta property="og:description" content="Small, self-hosted, no-nonsense tools.">
+    <meta property="og:image" content="https://winnicodes.github.io/assets/images/icon-512.png">
+
+    <link rel="icon" href="Monogram_2026.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="assets/images/icon-180.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/images/icon-180.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
-    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
 </head>
 
 <body>
-    <div id="profile">
-        <img id="userPhoto" src="assets/images/profile.png" alt="Profile picture of Winni.Codes">
-        <div id="userName">
-            <h1>winni.codes</h1>
-            <p>· eat · sleep · code · repeat ·</p>
+    <div class="backdrop"></div>
+
+    <!-- decorative shards, lifted from the monogram -->
+    <svg class="shard shard--a" viewBox="0 0 600 463" aria-hidden="true" focusable="false">
+        <polygon points="600 0 431.6 462.6 365.8 281.8 448.3 55.3 600 0" />
+    </svg>
+    <svg class="shard shard--b" viewBox="0 0 600 463" aria-hidden="true" focusable="false">
+        <polygon points="234.2 281.8 168.4 462.6 0 0 151.7 55.3 234.2 281.8" />
+    </svg>
+
+    <header class="wrap hero">
+        <div class="reveal" style="animation-delay:.05s">
+            <p class="hero__eyebrow">eat · sleep · code · repeat</p>
+            <h1 class="hero__title">winni<span>codes</span></h1>
+            <p class="hero__tag">Small tools that do <b>one thing</b> and get out of the way. Self-hosted where it
+                matters, portable where it helps. Everything below is <b>open source</b>.</p>
         </div>
-    </div>
-    <div id="links">
-        <a class="link" href="https://github.com/winnicodes" target="_blank"><i class="fa fa-github"></i> GitHub</a>
-    </div>
-    <br>
-    <div id="links">
-        <p><h1>· Tools ·</h1></p>
-         <a class="link" href="https://github.com/winnicodes/WinniLinkRelease/blob/main/README.md"><i class="fa fa-info" aria-hidden="true"></i> WinniLink</a>
-    </div>
+        <img class="hero__mark reveal" style="animation-delay:.18s" src="Monogram_2026.svg" width="188" height="188"
+            alt="winnicodes monogram">
+    </header>
+
+    <main class="wrap">
+        <h2 class="rule reveal" style="animation-delay:.28s">Pinned <em>/ 03</em></h2>
+
+        <section class="grid">
+            <a class="card reveal" style="animation-delay:.34s" href="https://github.com/winnicodes/pocketwatch"
+                target="_blank" rel="noopener" data-repo="pocketwatch">
+                <div class="card__head">
+                    <h3 class="card__name">pocketwatch</h3>
+                    <span class="card__arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <p class="card__desc">Selfhosted Minimal Timetracking</p>
+                <p class="card__note">Time tracking that runs on your own box. Deliberately stripped down to
+                    start, stop and see where the hours went — no seat licences, no cloud detour.</p>
+                <div class="card__meta">
+                    <span class="lang--ts"><span class="dot"></span>TypeScript</span>
+                    <span class="stars" data-stars>1</span>
+                </div>
+            </a>
+
+            <a class="card reveal" style="animation-delay:.42s" href="https://github.com/winnicodes/paperless-ui"
+                target="_blank" rel="noopener" data-repo="paperless-ui">
+                <div class="card__head">
+                    <h3 class="card__name">paperless-ui</h3>
+                    <span class="card__arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <p class="card__desc">A sleek, mobile-first dashboard for Paperless&nbsp;NGX</p>
+                <p class="card__note">A front end built for the phone first: your document archive stays readable,
+                    searchable and thumb-friendly instead of a desktop table squeezed onto a small screen.</p>
+                <div class="card__meta">
+                    <span class="lang--ts"><span class="dot"></span>TypeScript</span>
+                    <span class="stars" data-stars>0</span>
+                </div>
+            </a>
+
+            <a class="card reveal" style="animation-delay:.5s" href="https://github.com/winnicodes/PDF-Previewa"
+                target="_blank" rel="noopener" data-repo="PDF-Previewa">
+                <div class="card__head">
+                    <h3 class="card__name">PDF-Previewa</h3>
+                    <span class="card__arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <p class="card__desc">Repairs broken PDF previews in Windows Explorer</p>
+                <p class="card__note">A lightweight, portable utility for the classic Windows annoyance: the preview
+                    pane goes blank after a reader update. Run it, previews work again.</p>
+                <div class="card__meta">
+                    <span class="lang--autoit"><span class="dot"></span>AutoIt</span>
+                    <span class="stars" data-stars>2</span>
+                </div>
+            </a>
+        </section>
+
+        <h2 class="rule reveal" style="animation-delay:.56s">Elsewhere</h2>
+
+        <nav class="links reveal" style="animation-delay:.6s">
+            <a class="link" href="https://github.com/winnicodes" target="_blank" rel="noopener">GitHub</a>
+            <a class="link link--ghost" href="https://github.com/winnicodes?tab=repositories" target="_blank"
+                rel="noopener">All repos</a>
+        </nav>
+    </main>
+
+    <footer class="wrap foot">
+        <span>© <span id="year">2026</span> winnicodes</span>
+        <span>Built in the dark · <a href="https://github.com/winnicodes/winnicodes.github.io" target="_blank"
+                rel="noopener">source</a></span>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Live star counts, static numbers stay as fallback if the API is unreachable.
+        document.querySelectorAll('.card[data-repo]').forEach(async card => {
+            try {
+                const res = await fetch('https://api.github.com/repos/winnicodes/' + card.dataset.repo);
+                if (!res.ok) return;
+                const { stargazers_count } = await res.json();
+                card.querySelector('[data-stars]').textContent = stargazers_count;
+            } catch { /* offline or rate limited — keep the fallback */ }
+        });
+    </script>
 </body>
 
 </html>
