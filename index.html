@@ -5,124 +5,164 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>winnicodes</title>
-    <meta name="description" content="winnicodes — small, self-hosted, no-nonsense tools. Timetracking, a Paperless-NGX dashboard and a Windows PDF preview repair utility.">
-    <meta name="theme-color" content="#24333d">
+    <meta name="description" content="Minimal open source tools by winnicodes: pocketwatch for time tracking, rbox for screen recording and grayfall, a clean interface for Unraid.">
+    <meta name="theme-color" content="#eff0f1" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#24333d" media="(prefers-color-scheme: dark)">
 
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://winnicodes.github.io/">
     <meta property="og:title" content="winnicodes">
-    <meta property="og:description" content="Small, self-hosted, no-nonsense tools.">
+    <meta property="og:description" content="Minimal open source tools: pocketwatch, rbox and grayfall.">
     <meta property="og:image" content="https://winnicodes.github.io/assets/images/icon-512.png">
 
     <link rel="icon" href="Monogram_2026.svg" type="image/svg+xml">
     <link rel="alternate icon" href="assets/images/icon-180.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/images/icon-180.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-
+    <link rel="preload" href="assets/fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
-    <div class="backdrop"></div>
+    <div class="page page--split">
+        <header class="intro">
+            <svg class="mark" viewBox="212 280.7 600 462.6" width="56" height="43" aria-hidden="true">
+                <path d="M812 280.7 643.6 743.3 577.8 562.5 660.3 336ZM584.4 363.6 512 562.5 439.6 363.6 512 389.9ZM446.2 562.5 380.4 743.3 212 280.7 363.7 336Z" />
+            </svg>
+            <h1>winnicodes</h1>
+            <p>minimal tools.<br>free and open source.</p>
 
-    <!-- decorative shards, lifted from the monogram -->
-    <svg class="shard shard--a" viewBox="0 0 600 463" aria-hidden="true" focusable="false">
-        <polygon points="600 0 431.6 462.6 365.8 281.8 448.3 55.3 600 0" />
-    </svg>
-    <svg class="shard shard--b" viewBox="0 0 600 463" aria-hidden="true" focusable="false">
-        <polygon points="234.2 281.8 168.4 462.6 0 0 151.7 55.3 234.2 281.8" />
-    </svg>
+            <nav class="index" aria-label="Tools">
+                <svg class="index__pointer" viewBox="0 0 199 145" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M0 0 199 72.4 0 144.8 26.3 72.4Z" />
+                </svg>
+                <ul>
+                    <li><a href="#pocketwatch"><b>pocketwatch</b> <span>Time tracking</span></a></li>
+                    <li><a href="#rbox"><b>rbox</b> <span>Screen recorder</span></a></li>
+                    <li><a href="#grayfall"><b>grayfall</b> <span>Interface for Unraid</span></a></li>
+                </ul>
+            </nav>
 
-    <header class="wrap hero">
-        <div class="reveal" style="animation-delay:.05s">
-            <p class="hero__eyebrow">eat · sleep · code · repeat</p>
-            <h1 class="hero__title">winni<span>codes</span></h1>
-            <p class="hero__tag">Small tools that do <b>one thing</b> and get out of the way. Self-hosted where it
-                matters, portable where it helps. Everything below is <b>open source</b>.</p>
-        </div>
-        <img class="hero__mark reveal" style="animation-delay:.18s" src="Monogram_2026.svg" width="188" height="188"
-            alt="winnicodes monogram">
-    </header>
+            <a class="source" href="https://github.com/winnicodes">GitHub profile</a>
+        </header>
 
-    <main class="wrap">
-        <h2 class="rule reveal" style="animation-delay:.28s">Pinned <em>/ 03</em></h2>
-
-        <section class="grid">
-            <a class="card reveal" style="animation-delay:.34s" href="https://github.com/winnicodes/pocketwatch"
-                target="_blank" rel="noopener" data-repo="pocketwatch">
-                <div class="card__head">
-                    <h3 class="card__name">pocketwatch</h3>
-                    <span class="card__arrow" aria-hidden="true">&#8599;</span>
+        <main class="tools">
+            <article class="tool" id="pocketwatch">
+                <img src="assets/images/tools/pocketwatch-2000.webp"
+                    srcset="assets/images/tools/pocketwatch-1000.webp 1000w, assets/images/tools/pocketwatch-2000.webp 2000w"
+                    sizes="(min-width: 62.5em) clamp(576px, 152vh - 416px, 1280px), 92vw" width="2000" height="1250" fetchpriority="high"
+                    alt="pocketwatch: time tracking made simple. The running timer and the history on the desktop, the history on a phone">
+                <div class="tool__text">
+                    <div>
+                        <h2>pocketwatch</h2>
+                        <p>Minimal time tracking. Start the timer with one click, send the PDF to the client. All data
+                            stays on your machine.</p>
+                        <div class="actions">
+                            <a class="button" href="https://winnicodes.github.io/pocketwatch/">Try the live demo</a>
+                            <a href="https://github.com/winnicodes/pocketwatch" aria-label="pocketwatch on GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <dl class="facts">
+                        <div><dt>Runs on</dt><dd>Docker, Unraid</dd></div>
+                        <div><dt>Exports</dt><dd>PDF, CSV</dd></div>
+                        <div><dt>License</dt><dd>MIT</dd></div>
+                    </dl>
                 </div>
-                <p class="card__desc">Selfhosted Minimal Timetracking</p>
-                <p class="card__note">Time tracking that runs on your own box. Deliberately stripped down to
-                    start, stop and see where the hours went — no seat licences, no cloud detour.</p>
-                <div class="card__meta">
-                    <span class="lang--ts"><span class="dot"></span>TypeScript</span>
-                    <span class="stars" data-stars>1</span>
-                </div>
-            </a>
+            </article>
 
-            <a class="card reveal" style="animation-delay:.42s" href="https://github.com/winnicodes/paperless-ui"
-                target="_blank" rel="noopener" data-repo="paperless-ui">
-                <div class="card__head">
-                    <h3 class="card__name">paperless-ui</h3>
-                    <span class="card__arrow" aria-hidden="true">&#8599;</span>
+            <article class="tool" id="rbox">
+                <img src="assets/images/tools/rbox-1920.webp"
+                    srcset="assets/images/tools/rbox-1000.webp 1000w, assets/images/tools/rbox-1920.webp 1920w"
+                    sizes="(min-width: 62.5em) clamp(576px, 152vh - 416px, 1280px), 92vw" width="1920" height="1200"
+                    alt="rbox: drag a frame, hit record. A selection frame of 960 by 540 pixels with its toolbar">
+                <div class="tool__text">
+                    <div>
+                        <h2>rbox</h2>
+                        <p>Drag a frame, hit record. rbox captures any rectangle of your screen, exact to the pixel, with
+                            system sound and microphones.</p>
+                        <div class="actions">
+                            <a class="button" href="https://github.com/winnicodes/rbox/releases/latest">Download rbox</a>
+                            <a href="https://github.com/winnicodes/rbox" aria-label="rbox on GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <dl class="facts">
+                        <div><dt>Runs on</dt><dd>Windows 10, 11</dd></div>
+                        <div><dt>Saves as</dt><dd>MP4, GIF, PNG</dd></div>
+                        <div><dt>License</dt><dd>GPL-3.0</dd></div>
+                    </dl>
                 </div>
-                <p class="card__desc">A sleek, mobile-first dashboard for Paperless&nbsp;NGX</p>
-                <p class="card__note">A front end built for the phone first: your document archive stays readable,
-                    searchable and thumb-friendly instead of a desktop table squeezed onto a small screen.</p>
-                <div class="card__meta">
-                    <span class="lang--ts"><span class="dot"></span>TypeScript</span>
-                    <span class="stars" data-stars>0</span>
+            </article>
+
+            <article class="tool" id="grayfall">
+                <img src="assets/images/tools/grayfall-2000.webp"
+                    srcset="assets/images/tools/grayfall-1000.webp 1000w, assets/images/tools/grayfall-2000.webp 2000w"
+                    sizes="(min-width: 62.5em) clamp(576px, 152vh - 416px, 1280px), 92vw" width="2000" height="1250"
+                    alt="grayfall: your server at a glance. The Unraid dashboard on the desktop and on a phone">
+                <div class="tool__text">
+                    <div>
+                        <h2>grayfall</h2>
+                        <p>Your Unraid UI in a clean, responsive style. Cards instead of tables, and a real layout for the
+                            phone.</p>
+                        <div class="actions">
+                            <a class="button" href="https://github.com/winnicodes/grayfall#installation">Install grayfall</a>
+                            <a href="https://github.com/winnicodes/grayfall" aria-label="grayfall on GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <dl class="facts">
+                        <div><dt>Runs on</dt><dd>Unraid 7.0 or newer</dd></div>
+                        <div><dt>Status</dt><dd>Early development</dd></div>
+                        <div><dt>License</dt><dd>MIT</dd></div>
+                    </dl>
                 </div>
-            </a>
+            </article>
+        </main>
 
-            <a class="card reveal" style="animation-delay:.5s" href="https://github.com/winnicodes/PDF-Previewa"
-                target="_blank" rel="noopener" data-repo="PDF-Previewa">
-                <div class="card__head">
-                    <h3 class="card__name">PDF-Previewa</h3>
-                    <span class="card__arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <p class="card__desc">Repairs broken PDF previews in Windows Explorer</p>
-                <p class="card__note">A lightweight, portable utility for the classic Windows annoyance: the preview
-                    pane goes blank after a reader update. Run it, previews work again.</p>
-                <div class="card__meta">
-                    <span class="lang--autoit"><span class="dot"></span>AutoIt</span>
-                    <span class="stars" data-stars>2</span>
-                </div>
-            </a>
-        </section>
-
-        <h2 class="rule reveal" style="animation-delay:.56s">Elsewhere</h2>
-
-        <nav class="links reveal" style="animation-delay:.6s">
-            <a class="link" href="https://github.com/winnicodes" target="_blank" rel="noopener">GitHub</a>
-            <a class="link link--ghost" href="https://github.com/winnicodes?tab=repositories" target="_blank"
-                rel="noopener">All repos</a>
-        </nav>
-    </main>
-
-    <footer class="wrap foot">
-        <span>© <span id="year">2026</span> winnicodes</span>
-        <span>Built in the dark · <a href="https://github.com/winnicodes/winnicodes.github.io" target="_blank"
-                rel="noopener">source</a></span>
-    </footer>
+        <footer class="foot">
+            <a class="source" href="https://github.com/winnicodes">GitHub profile</a>
+        </footer>
+    </div>
 
     <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
+        // Mark the tool that is on screen. On a wide screen the stylesheet hides the others.
+        const links = [...document.querySelectorAll('.index a')];
+        const tools = links.map(link => document.querySelector(link.hash));
+        const pointer = document.querySelector('.index__pointer');
+        let current = 0;
 
-        // Live star counts, static numbers stay as fallback if the API is unreachable.
-        document.querySelectorAll('.card[data-repo]').forEach(async card => {
-            try {
-                const res = await fetch('https://api.github.com/repos/winnicodes/' + card.dataset.repo);
-                if (!res.ok) return;
-                const { stargazers_count } = await res.json();
-                card.querySelector('[data-stars]').textContent = stargazers_count;
-            } catch { /* offline or rate limited — keep the fallback */ }
-        });
+        function update() {
+            const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+            const passed = tools.filter(tool => tool.getBoundingClientRect().top < innerHeight * .5).length;
+            current = atEnd ? links.length - 1 : Math.max(0, passed - 1);
+            links.forEach((link, i) => i === current ? link.setAttribute('aria-current', 'true') : link.removeAttribute('aria-current'));
+            tools.forEach((tool, i) => tool.classList.toggle('is-current', i === current));
+            pointer.style.transform = `translateY(${links[current].offsetTop - links[0].offsetTop}px)`;
+        }
+
+        document.documentElement.classList.add('js');
+        addEventListener('scroll', update, { passive: true });
+        addEventListener('resize', update);
+        update();
+
+        // One turn of the wheel or one swipe on a trackpad is one tool. Without this a single notch snaps back.
+        const oneAtATime = matchMedia('screen and (min-width: 62.5em) and (min-height: 37.5em)');
+        let lastEvent = -1000, lastStep = 0, distance = 0;
+
+        addEventListener('wheel', event => {
+            if (!oneAtATime.matches || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+            event.preventDefault();
+            const now = event.timeStamp;
+            const delta = event.deltaY * (event.deltaMode ? 33 : 1);
+            if (now - lastEvent > 150) distance = lastStep = 0;
+            lastEvent = now;
+            distance += delta;
+            // The rest of a swipe that already moved on.
+            if (lastStep && (now - lastStep < 900 || Math.abs(delta) < 40)) return;
+            if (Math.abs(distance) < 40) return;
+            const next = tools[current + Math.sign(distance)];
+            lastStep = now;
+            distance = 0;
+            if (next) next.scrollIntoView();
+        }, { passive: false });
     </script>
 </body>
 
